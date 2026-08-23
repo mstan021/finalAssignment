@@ -1,0 +1,169 @@
+@font-face {
+    font-family: windows;
+    src: url(https://dl.dropbox.com/s/cn0l1yjacta4whv/W95FA.otf);
+}
+
+html {
+cursor:url("https://pixels.crd.co/assets/images/gallery23/d663c9c0.gif?v=29416114"), auto;  
+}
+
+body {
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    font-family:windows;
+    overflow-x:hidden;
+    background-color:lightgoldenrodyellow;
+}
+
+footer {
+    position:absolute;
+    bottom:0%;
+    left:0%;
+    right:0%;
+    padding:1.2rem;
+    background-color:#785847;
+    color:beige;
+    font-weight:500;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:0px;
+}
+
+nav {
+    height:35px;
+    background-color:#785847;
+    padding:10px;
+    display:flex;
+    justify-content:right;
+    align-items:center;
+}
+
+ul {
+    list-style:none;
+    display:flex;
+    float:right;
+}
+
+ul li {
+    margin:0 15px;
+}
+
+ul li a {
+    color:beige;
+    text-decoration:none;
+    font-size:20px;
+    text-transform:capitalize;  
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color:white;
+    font-size:20px;
+    text-transform:capitalize;
+    color:palegoldenrod;
+    text-decoration:underline;
+    cursor:url("https://pixels.crd.co/assets/images/gallery23/d663c9c0.gif?v=29416114"), auto;
+}
+
+.alignCenter {
+    padding:0.1rem 5rem;
+    text-align:justify;
+}
+
+.box {
+    background-color:white;
+    margin:30px;
+    padding:20px;
+    border-radius:50px;
+    height:400px;
+    width:700px;
+    float:left;
+}
+
+.contentBox {
+    color:#4f3a2f;
+}
+
+.boxAside {
+    background-color:white;
+    margin:30px;
+    padding:20px;
+    border-radius:50px;
+    height:400px;
+    width:380px;
+    float:left;
+    display:grid;
+    color:#4f3a2f;
+}
+
+.navImage {
+    width:200px;
+    position:absolute;
+    left:1%;
+}
+
+.box ul {
+    float:left;
+    display:grid;
+}
+
+.box a {
+    color:beige;
+    font-size:15px;
+    background-color:#785847;
+    padding:5px;
+    border-radius:10px;
+}
+
+.box a {
+    color:beige;
+    font-size:15px;
+    background-color:#785847;
+    padding:5px;
+    border-radius:10px;
+}
+
+.box a:hover,
+.box a.active {
+    color:palegoldenrod;
+    text-decoration:underline;
+    cursor:url("https://pixels.crd.co/assets/images/gallery23/d663c9c0.gif?v=29416114"), auto;   
+}
+
+.gallery {
+    flex-wrap:wrap;
+    justify-content:flex-start;
+    border-radius:50px;
+    display:grid;
+    grid-template-columns:auto auto auto;
+}
+
+.galleryContent {
+    padding:5px;
+    margin:5px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    width:100px;
+    display:grid;
+    transition:background-color 0.4s;
+}
+
+.galleryContent:hover {
+    border:1px solid #777;
+    background-color:lightgoldenrodyellow;
+    transition:color 0.4s;
+    cursor:pointer;
+}
+
+.galleryContent img {
+    width:100%;
+    height:auto;
+}
+
+.galleryContent div.desc {
+    padding:1px;
+    text-align:center;
+    color:#4f3a2f;
+}

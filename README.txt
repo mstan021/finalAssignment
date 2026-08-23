@@ -1,0 +1,4 @@
+Hello! My final project was essentially me taking the concept from a very early assignment, specifically our second assignment from this class, and making it into something more in line with my current skills! A site for people who want to adopt a cat (now any pet!) but are not sure where to start, it has plenty of links to adoption sources as well as volunteer sources and links to get to find everything you need to own a pet! I used a very similar javascript technique from the SPA assignment to make the different tabs, and took the image gallery concept from my portfolio assignment and changed it up to look nicely on this website, but without any links connected! That is about all I have to say for this assignment.
+
+This was a fun class, thank you for the opportunity!
+Melody Stanley <3
